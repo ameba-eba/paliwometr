@@ -1,0 +1,17 @@
+/.cache/
+/build/
+*.jks
+*.keystore
+*.p12
+*.pem
+*.apk
+*.idsig
+*.aab
+*.xlsx
+*.jpg
+*.webp
+Paliwometr-*.json
+local.properties
+.env
+__pycache__/
+.idea/

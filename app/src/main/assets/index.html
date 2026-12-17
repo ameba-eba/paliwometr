@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Paliwometr</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main></main>
+    <nav aria-label="Nawigacja"></nav>
+    <div id="status" role="status" hidden></div>
+    <input type="file" id="restore" accept="application/json" />
+    <dialog id="modal">
+      <p></p>
+      <div class="grid section">
+        <button data-action="cancel">Anuluj</button><button id="yes" class="green">Potwierdź</button>
+      </div>
+    </dialog>
+    <script src="seed.js"></script>
+    <script src="model.js"></script>
+    <script src="app.js"></script>
+    <script src="editor.js"></script>
+    <script src="settings.js"></script>
+    <script src="tesseract.min.js"></script>
+    <script src="ocr.js"></script>
+  </body>
+</html>
